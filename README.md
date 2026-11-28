@@ -2,7 +2,6 @@
 
 RecipeMate is a command line Python application for keeping a simple pantry inventory and finding recipes that fit what is on hand. It reports missing ingredient amounts and scales ingredient quantities to the serving count you choose.
 
-**GitHub repository:** [Ashutoshkumar184/RecipeMate-Pantry-Recipe-Recommender](https://github.com/Ashutoshkumar184/RecipeMate-Pantry-Recipe-Recommender)
 
 ## Features
 
